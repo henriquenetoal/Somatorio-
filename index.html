@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Somatório de Números</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Somatório de Números</h1>
+      <p class="descricao">
+        Digite um conjunto de números separados por vírgula para calcular a soma total.
+      </p>
+
+      <label for="numeros">Números:</label>
+      <input
+        type="text"
+        id="numeros"
+        placeholder="Ex: 10, 20, 30, 40"
+      />
+
+      <div class="botoes">
+        <button id="btnCalcular">Calcular Soma</button>
+        <button id="btnLimpar" class="secundario">Limpar</button>
+      </div>
+
+      <div class="resultado">
+        <h2>Resultado</h2>
+        <p id="saida">A soma aparecerá aqui.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
